@@ -1,0 +1,32 @@
+# Local environment and credentials
+.env
+.claude/settings.local.json
+venv/
+.venv/
+
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated application data
+outputs/charts/
+data/business.duckdb
+data/faiss_internal_docs/
+.streamlit/secrets.toml
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.idea/
