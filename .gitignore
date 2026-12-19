@@ -1,6 +1,6 @@
 # Local environment and credentials
 .env
-.claude/settings.local.json
+.claude/
 venv/
 .venv/
 
